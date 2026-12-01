@@ -2,7 +2,7 @@
 
 Software engineer with experience in **backend systems, infrastructure, and automation**, and a strong interest in **AI safety and long-term technology impact**.
 
-I like building reliable systems, cleaning up messy processes, and helping teams think more clearly about complex technical problems.
+I like cleaning up messy processes and thinking about complex (technical) problems.
 
 ---
 
